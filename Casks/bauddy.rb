@@ -7,25 +7,25 @@ cask "bauddy" do
     end
   end
 
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     on_arm do
-      sha256 "09ea37240c927ebc905492d3fbe84b6dab6906b96a2fbbe38c1b7d28bfc470dd"
+      sha256 "4e6c73f6606e7fbabd94644f60f95b0b480bfb68faff43a30034727faf23688c"
       url "https://github.com/ssimpson89/bauddy/releases/download/v#{version}/bauddy_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "8e7e88ceb4e3142d62dd12a02df3a61af7fa5cdfae72b2fc7ba9ab9794df751c"
+      sha256 "e7a0ec286977b6e6fcd324d98f3d7f6c7ed9f06afb439cabea61fd48074c2d62"
       url "https://github.com/ssimpson89/bauddy/releases/download/v#{version}/bauddy_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "619efc885ba01046beca66b560b2f7c1383f0ab112f945cf3d20c278521cffc1"
+      sha256 "6a2a2f3bb6e2a00178b4182bd27d7e64e829f3650a7fc81c21dea8313ab07894"
       url "https://github.com/ssimpson89/bauddy/releases/download/v#{version}/bauddy_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "e9c68e97ce164ca0cbc4d4fdeea841eb0fc066efc7239c81d3cea0c2ef1741c7"
+      sha256 "3dbe8ba5a4cf654a3e41088968dc1f40bccb14023ee3f3b28d57d1d6982760ad"
       url "https://github.com/ssimpson89/bauddy/releases/download/v#{version}/bauddy_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -43,5 +43,5 @@ cask "bauddy" do
 
   binary "bauddy"
 
-  # No zap stanza required
+  zap :not_required
 end
