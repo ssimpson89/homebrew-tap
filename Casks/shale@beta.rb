@@ -7,25 +7,25 @@ cask "shale@beta" do
     end
   end
 
-  version "0.0.1-beta"
+  version "0.0.2-beta"
 
   on_macos do
     on_arm do
-      sha256 "c4db71eb26926963d81aabf853cd0c9f3ccd4a19e1e3f6f0cd219656ad835cdd"
+      sha256 "a58709915064203055d947865e21e6b18b14add31025d7faa249d49bddea0e1f"
       url "https://github.com/ssimpson89/shale/releases/download/v#{version}/shale_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "278b4129d3ef8132460be99a5041727498f2a24de33fc43e0e693fa784182a9f"
+      sha256 "eb9d8bdd66e6a301a9ead823bce0b8379bb96451fa7989914d2190a2b7303b5c"
       url "https://github.com/ssimpson89/shale/releases/download/v#{version}/shale_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "30729bb4b6873617037a67cc5587adbe8a8851ac1df6abb35cf76a00a8b93c7f"
+      sha256 "f10bdda89063a8dbf118ba9f51d9223cfed87e3bee3521beeba83b4aba494d3e"
       url "https://github.com/ssimpson89/shale/releases/download/v#{version}/shale_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b9bc4bcc9c051b014f9359b5c99190cd4c4a84e238839b166f2ad5a218269551"
+      sha256 "fa8e7663bf4ba120cda2cc8066ef0959a3275f6c08809e22ebed9ea96f052efe"
       url "https://github.com/ssimpson89/shale/releases/download/v#{version}/shale_#{version}_linux_amd64.tar.gz"
     end
   end
